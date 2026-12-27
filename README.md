@@ -1,4 +1,4 @@
-# TegneKassen: support and privacy policy
+# Art Box (TegneKassen): support and privacy policy
 
 Served by GitHub Pages at https://overallapps.github.io/pages-tegnekassen/.
 
@@ -12,7 +12,8 @@ Served by GitHub Pages at https://overallapps.github.io/pages-tegnekassen/.
 | Italian | `it/index.html` | `it/privacy/index.html` |
 | Portuguese (Brazil) | `pt/index.html` | `pt/privacidade/index.html` |
 
-Change all languages together, and update the date on the policy. The App Store and the app link to
+The app is called TegneKassen in Danish and Art Box in all the others. Change all languages together, and update
+the date on the policy. The App Store and the app link to
 these addresses, so don't move the pages. No cookies, scripts or files from other sites: the policy says so.
 
 The font is Fredoka, under the SIL Open Font License (`assets/fredoka-OFL.txt`).
